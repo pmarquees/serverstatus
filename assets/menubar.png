@@ -1,0 +1,5 @@
+#!/usr/bin/env python3
+import base64
+# Valid 16x16 PNG with three horizontal bars
+png_data = b'iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAP0lEQVQ4jWNgGAWjYEgD////Z2BgYGD4//8/wwMGhv8P/jMwMPxnYPjPwMDA8J/h/4P///8zMDAw/GdgYBgFgxgAANrjC//Z964JAAAAAElFTkSuQmCC'
+print(base64.b64decode(png_data).decode('latin1'), end='')
